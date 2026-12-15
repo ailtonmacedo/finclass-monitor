@@ -1,5 +1,5 @@
 FINCLASS - ATIVOS / FUNDOS / EMPRESAS
-Gerado em: 10/12/2026 19:59:13
+Gerado em: 15/12/2026 10:32:57
 Itens coletados: 38
 Nomes únicos: 38
 
@@ -46,5 +46,5 @@ IBIUNA HEDGE ST | Multimercado
 KAPITALO KAPPA (OU ZETA) | Multimercado
 MS GLOBAL OPPORTUNITIES DÓLAR | Internacional (33.913.562/0001-85)
 NUCL11 | Teses alternativas
+TUDO11 (no exterior é o VALU) | Internacional
 USDB11 (no exterior é o BND) | Internacional
-WRLD11 (no exterior é o VT) | Internacional
